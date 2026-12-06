@@ -1,4 +1,4 @@
-# 📊 Project Title: Forum
+# 📊 Project Title: Forum: Four-Room Organizational Framework for Unified Management and AI-Assisted Governance
 
 \<div align="center">
 
@@ -343,9 +343,7 @@ List all datasets and references used in the project.
 
 | Dataset / Source | Description                        | Link                          |
 | ---------------- | ---------------------------------- | ----------------------------- |
-| Dataset 1        | DPWH Cabuyao Dataset               | [Source](https://example.com](https://lovethephilippines.com/data)) |
-| Dataset 2        | Description of the dataset         | [Source](https://example.com) |
-| Reference 1      | Supporting research or publication | [Source](https://example.com) |
+| Dataset 1        | DPWH Cabuyao Dataset               | [Reference](https://lovethephilippines.com/data) |
 
 **Note:** Cite the original data providers and disclose any preprocessing or limitations.
 
