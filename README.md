@@ -20,10 +20,9 @@
 
 | Name     | Role                 | GitHub                                   |
 | -------- | -------------------- | ---------------------------------------- |
-| Member 1 | Student / Developer  | [@username](https://github.com/username) |
-| Member 2 | Student / Researcher | [@username](https://github.com/username) |
-| Member 3 | Student / Analyst    | [@username](https://github.com/username) |
-| Mentor   | Project Mentor       | [@username](https://github.com/username) |
+| Engr. John Markdyl B. Vidad | Project Director  | [@username](https://github.com/username](https://github.com/math-dyl)) |
+| Mr. John Francis D. Reyes | Technical Lead | [@username](https://github.com/username) |
+| Mr. Prince Kenneth M. Alvarado | System Strategy Lead    | [@username](https://github.com/username) |
 
 ---
 
@@ -193,8 +192,10 @@ FORUM follows an integrated process involving government project dataset prepara
 
 System Workflow
 
-flowchart TD
+    flowchart TD
+    
     A[Government-Provided Project Dataset] --> B[Technical and Administrative Offices]
+    
     B -->|Validated and Organized Records| C[Planning Body]
 
     C -->|Published Existing Government Projects| D[Public Participation]
@@ -373,7 +374,7 @@ List all datasets and references used in the project.
 
 | Dataset / Source | Description                        | Link                          |
 | ---------------- | ---------------------------------- | ----------------------------- |
-| Dataset 1        | DPWH Cabuyao Dataset               | [Source]([https://example.com](https://lovethephilippines.com/data)) |
+| Dataset 1        | DPWH Cabuyao Dataset               | [Source](https://example.com](https://lovethephilippines.com/data)) |
 | Dataset 2        | Description of the dataset         | [Source](https://example.com) |
 | Reference 1      | Supporting research or publication | [Source](https://example.com) |
 
