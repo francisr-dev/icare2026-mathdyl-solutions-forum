@@ -20,7 +20,7 @@
 
 | Name     | Role                 | GitHub                                   |
 | -------- | -------------------- | ---------------------------------------- |
-| Engr. John Markdyl B. Vidad | Project Director  | [@math-dyl](https://github.com/username](https://github.com/math-dyl)) |
+| Engr. John Markdyl B. Vidad | Project Director  | [@math-dyl](https://github.com/math-dyl) |
 | Mr. John Francis D. Reyes | Technical Lead | [@francisr-dev](https://github.com/francisr-dev) |
 | Mr. Prince Kenneth M. Alvarado | Product Strategy Lead    | [@prikenalv](https://github.com/prikenalv) |
 
@@ -92,11 +92,9 @@ The system uses government-provided project datasets as the foundation for proje
 
 Artificial Intelligence supports the Planning Body through two primary capabilities:
 
-Public Feedback Analysis: AI summarizes citizen discussions, identifies recurring concerns, and generates project-specific summaries for the Planning Body.
-
-Budget Planning Assistance: AI analyzes historical government project datasets to generate estimated budget values and historical comparisons that assist the Planning Body in evaluating proposed projects.
-
-Through this approach, FORUM connects citizen perspectives and historical project data to support more informed government planning and policy recommendations.
+1. Public Feedback Analysis: AI summarizes citizen discussions, identifies recurring concerns, and generates project-specific summaries for the Planning Body.
+2. Budget Planning Assistance: AI analyzes historical government project datasets to generate estimated budget values and historical comparisons that assist the Planning Body in evaluating proposed projects.
+3. Through this approach, FORUM connects citizen perspectives and historical project data to support more informed government planning and policy recommendations.
 
 \<details> \<summary>\<strong>Click to expand policy details\</strong>\</summary>
 
@@ -113,48 +111,31 @@ FORUM integrates these two sources of information through an organized governmen
 ### Target Beneficiaries
 
 Primary Beneficiaries
-
-Local Government Planning Offices: Receive summarized citizen feedback and historical dataset-based budget estimates to support planning and budget evaluation.
-
-Local Government Units: Gain an integrated framework for organizing project information and supporting evidence-informed governance.
-
-Citizens: Gain access to existing government project information and an organized platform for discussing and providing feedback on those projects.
-
+1. City Planning and Development Coordinator (CPDC): Handles project planning by analyzing historical project data, estimated budgets, and citizen feedback to evaluate and prepare project proposals.
+2. Local Development Council (LDC): Reviews and evaluates project proposals endorsed by the CPDC before recommending them for approval and prioritization.
+3. City DPWH: Provides and validates infrastructure project data to support accurate project assessment and planning.
+   
 Secondary Beneficiaries
-
-Legislative Bodies: Can review public feedback insights and planning recommendations as references during policy deliberations.
-
-Technical and Administrative Offices: Can support government project dataset management and information validation.
-
-Local Communities: May benefit from more informed planning and improved consideration of community concerns.
+1. City Councilors: Use project insights and LDC recommendations as references for policy deliberations and budget decisions.
+2. Citizens and Local Communities: Access government project information and provide feedback to help ensure community concerns are considered in local development planning.
 
 ### Policy Recommendations
 
-Strengthen Government Project Data Management
-
-Encourage the consistent organization, validation, and updating of government project datasets to support reliable project information and historical analysis.
-
-Institutionalize Organized Public Feedback
-
-Provide citizens with project-specific discussion spaces where they can share observations, questions, and concerns regarding existing government projects.
-
-Integrate AI-Assisted Planning Analysis
-
-Utilize AI-generated citizen discussion summaries and historical dataset-based budget estimates as supporting references in government planning and budget evaluation.
+- Strengthen Government Project Data Management
+- Encourage the consistent organization, validation, and updating of government project datasets to support reliable project information and historical analysis.
+- Institutionalize Organized Public Feedback
+- Provide citizens with project-specific discussion spaces where they can share observations, questions, and concerns regarding existing government projects.
+- Integrate AI-Assisted Planning Analysis
+- Utilize AI-generated citizen discussion summaries and historical dataset-based budget estimates as supporting references in government planning and budget evaluation.
 
 ### Expected Impact
 
-Improved accessibility of existing government project information.
-
-More organized and consolidated citizen discussions.
-
-Better understanding of recurring public concerns through AI-generated summaries.
-
-More informed budget estimation through historical project data analysis.
-
-Stronger integration of citizen perspectives into planning activities.
-
-Improved support for evidence-informed policy recommendations and government decision-making.
+- Improved accessibility of existing government project information.
+- More organized and consolidated citizen discussions.
+- Better understanding of recurring public concerns through AI-generated summaries.
+- More informed budget estimation through historical project data analysis.
+- Stronger integration of citizen perspectives into planning activities.
+- Improved support for evidence-informed policy recommendations and government decision-making.
 
 \</details>
 
@@ -259,32 +240,22 @@ ORUM uses government project datasets and citizen discussions to provide two mai
 Historical project records are analyzed to identify patterns and provide budget references for future planning.
 
 Key Areas of Analysis:
-
-Historical approved budgets and contract costs.
-
-Project cost patterns based on type of work.
-
-Budget differences across provinces and project programs.
-
-Historical project characteristics and their relationship to project costs.
-
-Predicted budget and contract cost estimates for proposed projects.
+a. Historical approved budgets and contract costs.
+b. Project cost patterns based on type of work.
+c. Budget differences across provinces and project programs.
+d. Historical project characteristics and their relationship to project costs.
+e. Predicted budget and contract cost estimates for proposed projects.
 
 2. AI-Powered Citizen Discussion Analysis
 
 The AI processes comments and discussions associated with individual government projects.
 
 Key Areas of Analysis:
-
-Overall summary of citizen discussions.
-
-Frequently mentioned concerns.
-
-Recurring issues and observations.
-
-Categorization of public feedback.
-
-Project-specific discussion insights.
+a. Overall summary of citizen discussions.
+b. Frequently mentioned concerns.
+c. Recurring issues and observations.
+d. Categorization of public feedback.
+e. Project-specific discussion insights.
 
 ### Data Visualizations
 
@@ -302,11 +273,9 @@ Meanwhile, AI-powered discussion summarization helps consolidate citizen feedbac
 
 ### Policy Implications
 
-The integration of historical project data and citizen discussion summaries can support more evidence-informed planning.
-
-The system provides a structured way to consider both historical government project information and public perspectives when preparing planning and budget recommendations.
-
-AI-generated outputs remain subject to human review, validation, and government decision-making procedures.
+- The integration of historical project data and citizen discussion summaries can support more evidence-informed planning.
+- The system provides a structured way to consider both historical government project information and public perspectives when preparing planning and budget recommendations.
+- AI-generated outputs remain subject to human review, validation, and government decision-making procedures.
 
 ---
 
