@@ -20,9 +20,9 @@
 
 | Name     | Role                 | GitHub                                   |
 | -------- | -------------------- | ---------------------------------------- |
-| Engr. John Markdyl B. Vidad | Project Director  | [@username](https://github.com/username](https://github.com/math-dyl)) |
-| Mr. John Francis D. Reyes | Technical Lead | [@username](https://github.com/username) |
-| Mr. Prince Kenneth M. Alvarado | Product Strategy Lead    | [@username](https://github.com/username) |
+| Engr. John Markdyl B. Vidad | Project Director  | [@math-dyl](https://github.com/username](https://github.com/math-dyl)) |
+| Mr. John Francis D. Reyes | Technical Lead | [@francisr-dev](https://github.com/francisr-dev) |
+| Mr. Prince Kenneth M. Alvarado | Product Strategy Lead    | [@prikenalv](https://github.com/prikenalv) |
 
 ---
 
