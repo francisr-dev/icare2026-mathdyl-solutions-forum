@@ -1,6 +1,11 @@
 # 📊 Project Title: Forum: Four-Room Organizational Framework for Unified Management and AI-Assisted Governance
 
+## MAIN OBJECTIVE
+FORUM addresses the disconnect between public input, government project records, and historical data in local governance.
 
+Decision-makers often lack a connected view of what citizens are saying about projects and what past projects actually cost. Public comments, official project records, and historical cost data sit in separate places, so they rarely inform planning and budget decisions effectively.
+
+FORUM brings these together on one platform with four connected "rooms": the Legislative Body, the Planning Body, the Technical and Administrative Room, and Public Participation. Citizens can browse government projects and share comments, questions, and observations. AI then summarizes recurring public concerns and uses historical project data to generate cost references for budget evaluation. The Planning Body uses these insights to make recommendations, which move on to the Legislative Body for deliberation.
 ---
 
 ## 👥 Team Members
