@@ -279,9 +279,9 @@ Meanwhile, AI-powered discussion summarization helps consolidate citizen feedbac
 
 ---
 
-## ⚙️ Setup and Installation Guide
+### ⚙️ Setup and Installation Guide
 
-Follow these instructions to set up and run the FORUM project locally.
+Follow these instructions to set up and run the **FORUM** project locally.
 
 ### Prerequisites
 
@@ -294,101 +294,141 @@ Make sure the following tools are installed:
 - Git
 - Visual Studio Code (recommended)
 
+---
+
 ### 1. Clone the Repository
 
+```bash
 git clone https://github.com/francisr-dev/icare2026-mathdyl-solutions-forum.git
+```
 
 ### 2. Navigate to the Project Directory
 
+```bash
 cd forum-repository
+```
 
 ### 3. Backend Setup (Laravel)
 
 Navigate to the Laravel backend directory:
 
+```bash
 cd forum-backend
+```
 
-Install PHP dependencies:
+**Install PHP dependencies:**
 
+```bash
 composer install
+```
 
-Create the environment configuration file:
+**Create the environment configuration file:**
 
+For macOS/Linux:
+
+```bash
 cp .env.example .env
+```
 
 For Windows Command Prompt:
 
-cmd
+```cmd
 copy .env.example .env
+```
 
-Generate the application key:
+**Generate the application key:**
 
+```bash
 php artisan key:generate
+```
 
-Configure your database credentials in the .env file:
+**Configure your database credentials in the `.env` file:**
 
-env
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=forum_db
 DB_USERNAME=root
 DB_PASSWORD=
+```
 
-Create the forum_db database in MySQL, then run the migrations:
+Create a database named `forum_db` in MySQL.
 
+**Run database migrations:**
+
+```bash
 php artisan migrate
+```
 
 If the project includes database seeders, run:
 
+```bash
 php artisan db:seed
+```
 
-Start the Laravel development server:
+**Start the Laravel development server:**
 
+```bash
 php artisan serve
+```
 
 The backend API will be available at:
 
-text
+```text
 http://127.0.0.1:8000
+```
+
+---
 
 ### 4. Frontend Setup (Vue.js)
 
 Open another terminal and navigate to the Vue.js frontend directory:
 
+```bash
 cd forum-frontend
+```
 
-Install the frontend dependencies:
+**Install frontend dependencies:**
 
+```bash
 npm install
+```
 
-Configure the API base URL in the frontend environment file if required:
+**Configure the API base URL in the frontend environment file, if required:**
 
-env
+```env
 VITE_API_BASE_URL=http://127.0.0.1:8000/api
+```
 
-Start the Vue.js development server:
+**Start the Vue.js development server:**
 
+```bash
 npm run dev
+```
 
-The frontend will be available at the URL displayed in your terminal, usually:
+The frontend will be available at:
 
-text
+```text
 http://localhost:5173
+```
+
+---
 
 ### 5. Running the Complete Application
 
-Make sure the required services are running in separate terminals:
+Make sure both services are running simultaneously in separate terminals.
 
 | Component | Command | Local URL |
-|---|---|---|
-| Laravel Backend | php artisan serve | http://127.0.0.1:8000 |
-| Vue.js Frontend | npm run dev | http://localhost:5173 |
+|:---|:---|:---|
+| Laravel Backend | `php artisan serve` | `http://127.0.0.1:8000` |
+| Vue.js Frontend | `npm run dev` | `http://localhost:5173` |
 
-Open the Vue.js frontend URL in your browser to access FORUM.
+Open the Vue.js frontend URL in your browser to access the **FORUM** application.
 
-*Note:* Adjust directory names, environment variables, and service commands according to the actual repository structure and configuration.
+---
 
+**Note:** Adjust directory names, environment variables, and service commands according to the actual repository structure and configuration.
 ## 📚 Data Source(s)
 
 List all datasets and references used in the project.
