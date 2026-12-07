@@ -15,7 +15,7 @@
 
 ## 🎯 Project Overview
 
-FORUM (Four-Room Organizational Framework for Unified Management and AI-Assisted Governance) is a proposed centralized governance and planning support system designed for City and Municipal Local Government Units (LGUs).
+FORUM (Four-Room Organizational  for Unified Management and AI-Assisted Governance) is a proposed centralized governance and planning support system designed for City and Municipal Local Government Units (LGUs).
 The platform establishes four interconnected digital environments representing the major stakeholders involved in local government governance, planning, administration, and public participation.
 
 The four rooms are:
@@ -83,8 +83,6 @@ Artificial Intelligence supports the Planning Body through two primary capabilit
 2. Budget Planning Assistance: AI analyzes historical government project datasets to generate estimated budget values and historical comparisons that assist the Planning Body in evaluating proposed projects.
 3. Through this approach, FORUM connects citizen perspectives and historical project data to support more informed government planning and policy recommendations.
 
-\<details> \<summary>\<strong>Click to expand policy details\</strong>\</summary>
-
 ### Background
 
 Government infrastructure and development projects involve multiple stakeholders, including planning offices, technical and administrative personnel, legislative bodies, and citizens.
@@ -142,10 +140,9 @@ Secondary Beneficiaries
 | Category              | Technologies                      |
 | --------------------- | --------------------------------- |
 | Data Processing       | Pandas, NumPy                     |
-| Visualization         | Matplotlib, Seaborn, Plotly       |
 | Machine Learning      | Scikit-learn                      |
-| Business Intelligence | Power BI, Excel                   |
-| Development           | Jupyter Notebook, VS Code, GitHub |
+| Business Intelligence | Excel                             |
+| Development           | VS Code, GitHub                   |
 
 ### Environment
 
@@ -247,11 +244,15 @@ e. Project-specific discussion insights.
 
 ### Data Visualizations
 
+<img width="830" height="376" alt="image" src="https://github.com/user-attachments/assets/96b48bcc-fe7d-4808-bfc9-abd4c2159d74" />
 Figure 1. Historical government project budget distribution.
 
+<img width="576" height="378" alt="image" src="https://github.com/user-attachments/assets/2ffa72db-0fde-4edf-b19a-731733dbea83" />
 Figure 2. Comparison of approved budgets and contract costs.
 
+<img width="895" height="622" alt="image" src="https://github.com/user-attachments/assets/b9ec73b2-7b4a-466b-81bd-88ca818a9b8e" />
 Figure 3. AI-generated summary of citizen discussion categories.
+
 
 ### Interpretation
 
@@ -431,13 +432,9 @@ List all datasets and references used in the project.
 
 ## 🎥 Video Pitch Presentation
 
-\<div align="center">
-
 ### Watch Our Project Presentation
 
 https://youtu.be/yTc7RBLRxAo 
-
-\</div>
 
 ---
 
@@ -446,8 +443,6 @@ https://youtu.be/yTc7RBLRxAo
 This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
-
-\<div align="center">
 
 **Developed for the ICARE Hackathon**
 
