@@ -1,18 +1,5 @@
 # 📊 Project Title: Forum: Four-Room Organizational Framework for Unified Management and AI-Assisted Governance
 
-\<div align="center">
-
-### Enhancing [Your Project's Main Objective]
-
-**A short description of what your project does and the problem it addresses.**
-
-
-\
-
-
-*Analytics Interpreted into Policy*
-
-\</div>
 
 ---
 
@@ -453,7 +440,7 @@ List all datasets and references used in the project.
 
 ### Watch Our Project Presentation
 
-[▶️ Click Here to Watch the Video Pitch](https://youtu.be/yTc7RBLRxAo)
+https://youtu.be/yTc7RBLRxAo 
 
 \</div>
 
