@@ -144,7 +144,13 @@ Secondary Beneficiaries
 ## 🛠️ Technology Stack
 
 ### Programming Languages
+- PHP 
+- Javascript
+- MySQL
 
+### Frameworkds
+- Laravel
+- Vue.js
 
 \
 
