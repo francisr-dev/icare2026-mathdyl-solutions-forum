@@ -447,7 +447,7 @@ List all datasets and references used in the project.
 
 ### Watch Our Project Presentation
 
-[▶️ Click Here to Watch the Video Pitch](YOUR_VIDEO_LINK)
+[▶️ Click Here to Watch the Video Pitch](https://youtu.be/yTc7RBLRxAo)
 
 \</div>
 
