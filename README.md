@@ -281,61 +281,113 @@ Meanwhile, AI-powered discussion summarization helps consolidate citizen feedbac
 
 ## ⚙️ Setup and Installation Guide
 
-Follow these instructions to run the project locally.
+Follow these instructions to set up and run the FORUM project locally.
 
 ### Prerequisites
 
-- Python 3.x
+Make sure the following tools are installed:
+
+- PHP 8.2 or higher
+- Composer
+- Node.js and npm
+- MySQL
 - Git
-- VS Code or Jupyter Notebook
+- Visual Studio Code (recommended)
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/username/repository-name.git
-```
+git clone https://github.com/francisr-dev/icare2026-mathdyl-solutions-forum.git
 
 ### 2. Navigate to the Project Directory
 
-```bash
-cd repository-name
-```
+cd forum-repository
 
-### 3. Create a Virtual Environment
+### 3. Backend Setup (Laravel)
 
-```bash
-python -m venv venv
-```
+Navigate to the Laravel backend directory:
 
-### 4. Activate the Environment
+cd forum-backend
 
-**Windows:**
+Install PHP dependencies:
 
-```bash
-venv\Scripts\activate
-```
+composer install
 
-**Linux / macOS:**
+Create the environment configuration file:
 
-```bash
-source venv/bin/activate
-```
+cp .env.example .env
 
-### 5. Install Dependencies
+For Windows Command Prompt:
 
-```bash
-pip install -r requirements.txt
-```
+cmd
+copy .env.example .env
 
-### 6. Run the Project
+Generate the application key:
 
-```bash
-jupyter notebook
-```
+php artisan key:generate
 
-Follow the notebook execution order to reproduce the analysis.
+Configure your database credentials in the .env file:
 
----
+env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=forum_db
+DB_USERNAME=root
+DB_PASSWORD=
+
+Create the forum_db database in MySQL, then run the migrations:
+
+php artisan migrate
+
+If the project includes database seeders, run:
+
+php artisan db:seed
+
+Start the Laravel development server:
+
+php artisan serve
+
+The backend API will be available at:
+
+text
+http://127.0.0.1:8000
+
+### 4. Frontend Setup (Vue.js)
+
+Open another terminal and navigate to the Vue.js frontend directory:
+
+cd forum-frontend
+
+Install the frontend dependencies:
+
+npm install
+
+Configure the API base URL in the frontend environment file if required:
+
+env
+VITE_API_BASE_URL=http://127.0.0.1:8000/api
+
+Start the Vue.js development server:
+
+npm run dev
+
+The frontend will be available at the URL displayed in your terminal, usually:
+
+text
+http://localhost:5173
+
+### 5. Running the Complete Application
+
+Make sure the required services are running in separate terminals:
+
+| Component | Command | Local URL |
+|---|---|---|
+| Laravel Backend | php artisan serve | http://127.0.0.1:8000 |
+| Vue.js Frontend | npm run dev | http://localhost:5173 |
+
+Open the Vue.js frontend URL in your browser to access FORUM.
+
+*Note:* Adjust directory names, environment variables, and service commands according to the actual repository structure and configuration.
 
 ## 📚 Data Source(s)
 
