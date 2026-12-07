@@ -124,8 +124,6 @@ Secondary Beneficiaries
 - Stronger integration of citizen perspectives into planning activities.
 - Improved support for evidence-informed policy recommendations and government decision-making.
 
-\</details>
-
 ---
 
 ## 🛠️ Technology Stack
@@ -138,9 +136,6 @@ Secondary Beneficiaries
 ### Frameworkds
 - Laravel
 - Vue.js
-
-\
-
 
 ### Libraries and Tools
 
