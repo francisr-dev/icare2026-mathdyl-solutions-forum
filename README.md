@@ -244,14 +244,23 @@ e. Project-specific discussion insights.
 
 ### Data Visualizations
 
-<img width="830" height="376" alt="image" src="https://github.com/user-attachments/assets/96b48bcc-fe7d-4808-bfc9-abd4c2159d74" />
-Figure 1. Historical government project budget distribution.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/96b48bcc-fe7d-4808-bfc9-abd4c2159d74" width="830" alt="Historical government project budget distribution" />
+  <br />
+  <em>Figure 1. Historical government project budget distribution.</em>
+</p>
 
-<img width="576" height="378" alt="image" src="https://github.com/user-attachments/assets/2ffa72db-0fde-4edf-b19a-731733dbea83" />
-Figure 2. Comparison of approved budgets and contract costs.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2ffa72db-0fde-4edf-b19a-731733dbea83" width="830" alt="Comparison of approved budgets and contract costs" />
+  <br />
+  <em>Figure 2. Comparison of approved budgets and contract costs.</em>
+</p>
 
-<img width="895" height="622" alt="image" src="https://github.com/user-attachments/assets/b9ec73b2-7b4a-466b-81bd-88ca818a9b8e" />
-Figure 3. AI-generated summary of citizen discussion categories.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9ec73b2-7b4a-466b-81bd-88ca818a9b8e" width="830" alt="AI-generated summary of citizen discussion categories" />
+  <br />
+  <em>Figure 3. AI-generated summary of citizen discussion categories.</em>
+</p>
 
 
 ### Interpretation
