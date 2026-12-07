@@ -456,5 +456,3 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 **Developed for the ICARE Hackathon**
 
 *Turning Data into Insights. Insights into Policy.*
-
-\</div>
