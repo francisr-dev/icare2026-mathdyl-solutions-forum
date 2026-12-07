@@ -1,4 +1,4 @@
-# 📊 Project Title: Your Project Name
+# 📊 Project Title: Forum: Four-Room Organizational Framework for Unified Management and AI-Assisted Governance
 
 \<div align="center">
 
@@ -20,22 +20,53 @@
 
 | Name     | Role                 | GitHub                                   |
 | -------- | -------------------- | ---------------------------------------- |
-| Member 1 | Student / Developer  | [@username](https://github.com/username) |
-| Member 2 | Student / Researcher | [@username](https://github.com/username) |
-| Member 3 | Student / Analyst    | [@username](https://github.com/username) |
-| Mentor   | Project Mentor       | [@username](https://github.com/username) |
+| Engr. John Markdyl B. Vidad | Project Director  | [@math-dyl](https://github.com/math-dyl) |
+| Mr. John Francis D. Reyes | Technical Lead | [@francisr-dev](https://github.com/francisr-dev) |
+| Mr. Prince Kenneth M. Alvarado | Product Strategy Lead    | [@prikenalv](https://github.com/prikenalv) |
 
 ---
 
 ## 🎯 Project Overview
 
-Provide a brief overview of the project, its objectives, and the problem it intends to address.
+FORUM (Four-Room Organizational Framework for Unified Management and AI-Assisted Governance) is a proposed centralized governance and planning support system designed for City and Municipal Local Government Units (LGUs).
+The platform establishes four interconnected digital environments representing the major stakeholders involved in local government governance, planning, administration, and public participation.
+
+The four rooms are:
+1. Legislative Body – Provides an environment for reviewing, deliberating, and processing policies, ordinances, resolutions, and government recommendations.
+2. Planning Body – Supports development planning, reviews citizen feedback summaries, and uses historical government project datasets with AI-assisted budget analysis to support project evaluation and budget preparation.
+3. Technical and Administrative Offices – Facilitates technical and administrative coordination, government project dataset management, and validation of available project information.
+4. Public Participation – Allows citizens to browse existing government projects and participate in project-specific discussions by submitting comments, questions, observations, and feedback.
+
+Artificial Intelligence Integration
+Artificial Intelligence serves as an analytical assistant primarily supporting the Planning Body through two core functions:
+1. Citizen Discussion Summarization
+The AI analyzes citizen comments and discussions associated with existing government projects. It summarizes public feedback, identifies recurring concerns, and categorizes common discussion topics so that the Planning Body can efficiently understand the perspectives and concerns of citizens.
+Its functions include:
+- Summarizing citizen comments and discussions per government project.
+- Identifying recurring concerns and frequently discussed issues.
+- Categorizing feedback related to project implementation, delays, construction quality, accessibility, and community impact.
+- Generating concise discussion summaries for the Planning Body.
+
+2. Historical Dataset-Based Budget Assistance
+- The AI assists the Planning Body in evaluating proposed government project budgets using historical government project datasets.
+- It analyzes previous government projects and their available information, including:
+- Project location and province.
+- Type of work and project program.
+- Approved budget or Approved Budget for the Contract (ABC).
+- Contract cost.
+- Other relevant project characteristics.
+
+Using historical records and trained predictive models, the system can provide estimated budget values and comparisons with similar previous projects. These outputs serve as references for the Planning Body when preparing and evaluating budget recommendations.
+
+Important: AI-generated discussion summaries and budget estimates are decision-support outputs only. They do not automatically verify citizen claims, approve projects, authorize government expenditures, or replace the responsibilities of government personnel.
 
 ### Objectives
 
-- Objective 1
-- Objective 2
-- Objective 3
+- Establish an integrated four-room governance framework connecting the Legislative Body, Planning Body, Technical and Administrative Offices, and Public Participation.
+- Provide citizens with access to existing government project information and a dedicated platform for project-specific discussions and feedback.
+- Use AI to summarize citizen discussions and identify recurring public concerns for the Planning Body.
+- Develop an AI-assisted budget analysis capability using historical government project datasets to support budget estimation and planning.
+- Promote transparent, accountable, and evidence-informed government planning and policy development.
 
 ---
 
@@ -45,31 +76,66 @@ Provide a brief overview of the project, its objectives, and the problem it inte
 
 **Policy Problem:**
 
-Describe the governance or policy problem being addressed.
+Local government planning and decision-making require reliable project information, meaningful public participation, and historical data to support budget preparation. However, government project information, citizen feedback, and planning processes may be distributed across different platforms and offices.
+
+Citizens may have limited opportunities to discuss specific government projects in an organized environment, while government personnel may face challenges consolidating large volumes of public feedback into useful planning insights.
+
+Additionally, budget preparation and evaluation require the analysis of previous government projects. Historical project records may be underutilized when estimating the potential cost of new project proposals.
+
+These challenges can make it difficult to consistently integrate public perspectives and historical project information into government planning.
 
 **Proposed Solution:**
 
-Explain how your proposed system or framework addresses the identified problem and supports evidence-based decision-making.
+FORUM proposes a centralized four-room digital framework that organizes government project information, public discussions, and planning activities into one interconnected platform.
+
+The system uses government-provided project datasets as the foundation for project information. Citizens can browse existing projects and participate in discussions associated with those projects. Citizens cannot create, register, or modify official government project records.
+
+Artificial Intelligence supports the Planning Body through two primary capabilities:
+
+1. Public Feedback Analysis: AI summarizes citizen discussions, identifies recurring concerns, and generates project-specific summaries for the Planning Body.
+2. Budget Planning Assistance: AI analyzes historical government project datasets to generate estimated budget values and historical comparisons that assist the Planning Body in evaluating proposed projects.
+3. Through this approach, FORUM connects citizen perspectives and historical project data to support more informed government planning and policy recommendations.
 
 \<details> \<summary>\<strong>Click to expand policy details\</strong>\</summary>
 
 ### Background
 
-Provide the relevant background and context of the policy problem.
+Government infrastructure and development projects involve multiple stakeholders, including planning offices, technical and administrative personnel, legislative bodies, and citizens.
+
+Government project datasets contain valuable historical information, such as project locations, types of work, approved budgets, contract costs, and implementation status. These records can help government planners understand previous project costs and identify useful references for future planning.
+
+At the same time, citizens are important sources of community feedback. Their discussions and observations about existing projects can provide additional perspectives on project implementation, accessibility, construction quality, and community needs.
+
+FORUM integrates these two sources of information through an organized government project discussion platform and AI-assisted planning analysis.
 
 ### Target Beneficiaries
 
-Identify the primary and secondary beneficiaries.
+Primary Beneficiaries
+1. City Planning and Development Coordinator (CPDC): Handles project planning by analyzing historical project data, estimated budgets, and citizen feedback to evaluate and prepare project proposals.
+2. Local Development Council (LDC): Reviews and evaluates project proposals endorsed by the CPDC before recommending them for approval and prioritization.
+3. City DPWH: Provides and validates infrastructure project data to support accurate project assessment and planning.
+   
+Secondary Beneficiaries
+1. City Councilors: Use project insights and LDC recommendations as references for policy deliberations and budget decisions.
+2. Citizens and Local Communities: Access government project information and provide feedback to help ensure community concerns are considered in local development planning.
 
 ### Policy Recommendations
 
-1. Recommendation 1
-2. Recommendation 2
-3. Recommendation 3
+- Strengthen Government Project Data Management
+- Encourage the consistent organization, validation, and updating of government project datasets to support reliable project information and historical analysis.
+- Institutionalize Organized Public Feedback
+- Provide citizens with project-specific discussion spaces where they can share observations, questions, and concerns regarding existing government projects.
+- Integrate AI-Assisted Planning Analysis
+- Utilize AI-generated citizen discussion summaries and historical dataset-based budget estimates as supporting references in government planning and budget evaluation.
 
 ### Expected Impact
 
-Explain the expected improvements in governance, transparency, accountability, or public service delivery.
+- Improved accessibility of existing government project information.
+- More organized and consolidated citizen discussions.
+- Better understanding of recurring public concerns through AI-generated summaries.
+- More informed budget estimation through historical project data analysis.
+- Stronger integration of citizen perspectives into planning activities.
+- Improved support for evidence-informed policy recommendations and government decision-making.
 
 \</details>
 
@@ -78,7 +144,13 @@ Explain the expected improvements in governance, transparency, accountability, o
 ## 🛠️ Technology Stack
 
 ### Programming Languages
+- PHP 
+- Javascript
+- MySQL
 
+### Frameworkds
+- Laravel
+- Vue.js
 
 \
 
@@ -103,19 +175,63 @@ Explain the expected improvements in governance, transparency, accountability, o
 
 ## 🔬 Methodology
 
-Describe the overall process followed in developing the project, from data collection to policy recommendations.
+FORUM follows an integrated process involving government project dataset preparation, citizen participation, AI-assisted analysis, and government planning review.
 
-```mermaid
-flowchart LR
-    A[Data Collection] --> B[Data Cleaning]
-    B --> C[Exploratory Data Analysis]
-    C --> D[Data Visualization]
-    D --> E[Pattern Identification]
-    E --> F[Policy Insights]
-    F --> G[Recommendations]
-```
+System Workflow
 
----
+    flowchart TD
+    
+    A[Government-Provided Project Dataset] --> B[Technical and Administrative Offices]
+    
+    B -->|Validated and Organized Records| C[Planning Body]
+
+    C -->|Published Existing Government Projects| D[Public Participation]
+
+    D -->|Citizen Comments, Questions, and Feedback| E[AI-Assisted Analysis]
+
+    A -->|Historical Project Records| F[AI Budget Analysis]
+
+    E -->|Summarized Discussions and Recurring Concerns| C
+    F -->|Estimated Budgets and Historical Comparisons| C
+
+    C -->|Planning and Budget Recommendations| G[Legislative Body]
+
+    G --> H[Government Review and Policy Deliberation]
+
+Development Process
+
+1. Government Project Data Collection
+
+Collect available government project datasets containing historical project information, including project identifiers, locations, types of work, programs, approved budgets, contract costs, and implementation details.
+
+2. Data Preprocessing
+
+Clean and prepare the collected datasets by handling missing values, duplicates, inconsistent formats, and irrelevant records. Filter the data according to the project's geographic and analytical scope when necessary.
+
+3. Historical Dataset Analysis
+
+Perform exploratory data analysis to understand historical project characteristics, budget distributions, contract costs, and relationships among project attributes.
+
+4. Budget Prediction Model Development
+
+Develop and evaluate machine learning models using historical project records to estimate relevant budget values and contract costs based on available project characteristics.
+
+5. Government Project Publication
+
+Make validated and authorized government project records available in the Public Participation room. Citizens can browse and discuss these existing records but cannot create official government projects.
+
+6. Citizen Discussion Collection
+
+Collect project-specific comments, questions, observations, and feedback submitted by citizens.
+
+7. AI-Powered Discussion Summarization
+
+Use an AI model to analyze citizen discussions and generate concise summaries, recurring concerns, and categorized feedback for the Planning Body.
+
+8. Planning and Policy Support
+
+Present discussion summaries and historical dataset-based budget estimates to the Planning Body as references for project planning, budget evaluation, and recommendations.
+
 
 ## 📈 Insights and Analyses
 
@@ -123,97 +239,209 @@ Present the findings generated from the collected datasets.
 
 ### Key Findings
 
-1. **Finding 1:** Describe the first significant observation.
-2. **Finding 2:** Describe the second significant observation.
-3. **Finding 3:** Describe the third significant observation.
+ORUM uses government project datasets and citizen discussions to provide two main categories of analytical insights.
+
+1. Historical Government Project and Budget Analysis
+
+Historical project records are analyzed to identify patterns and provide budget references for future planning.
+
+Key Areas of Analysis:
+a. Historical approved budgets and contract costs.
+b. Project cost patterns based on type of work.
+c. Budget differences across provinces and project programs.
+d. Historical project characteristics and their relationship to project costs.
+e. Predicted budget and contract cost estimates for proposed projects.
+
+2. AI-Powered Citizen Discussion Analysis
+
+The AI processes comments and discussions associated with individual government projects.
+
+Key Areas of Analysis:
+a. Overall summary of citizen discussions.
+b. Frequently mentioned concerns.
+c. Recurring issues and observations.
+d. Categorization of public feedback.
+e. Project-specific discussion insights.
 
 ### Data Visualizations
 
-Add your generated charts and figures here.
+Figure 1. Historical government project budget distribution.
 
-Example:
+Figure 2. Comparison of approved budgets and contract costs.
 
-
-
-*Figure 1. Description of the visualization and its key finding.*
+Figure 3. AI-generated summary of citizen discussion categories.
 
 ### Interpretation
 
-Explain what the findings mean and how they relate to the identified policy problem.
+The historical dataset analysis provides the Planning Body with references derived from previous government projects. By examining similar project characteristics and historical costs, the system can assist in producing more informed budget estimates.
+
+Meanwhile, AI-powered discussion summarization helps consolidate citizen feedback into understandable project-specific insights. This allows the Planning Body to review public concerns without manually examining every individual comment.
 
 ### Policy Implications
 
-Discuss how the results can guide government decisions, improve accountability, and support evidence-based policy development.
+- The integration of historical project data and citizen discussion summaries can support more evidence-informed planning.
+- The system provides a structured way to consider both historical government project information and public perspectives when preparing planning and budget recommendations.
+- AI-generated outputs remain subject to human review, validation, and government decision-making procedures.
 
 ---
 
-## ⚙️ Setup and Installation Guide
+### ⚙️ Setup and Installation Guide
 
-Follow these instructions to run the project locally.
+Follow these instructions to set up and run the **FORUM** project locally.
 
 ### Prerequisites
 
-- Python 3.x
+Make sure the following tools are installed:
+
+- PHP 8.2 or higher
+- Composer
+- Node.js and npm
+- MySQL
 - Git
-- VS Code or Jupyter Notebook
+- Visual Studio Code (recommended)
+
+---
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/username/repository-name.git
+git clone https://github.com/francisr-dev/icare2026-mathdyl-solutions-forum.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd repository-name
+cd forum-repository
 ```
 
-### 3. Create a Virtual Environment
+### 3. Backend Setup (Laravel)
+
+Navigate to the Laravel backend directory:
 
 ```bash
-python -m venv venv
+cd forum-backend
 ```
 
-### 4. Activate the Environment
-
-**Windows:**
+**Install PHP dependencies:**
 
 ```bash
-venv\Scripts\activate
+composer install
 ```
 
-**Linux / macOS:**
+**Create the environment configuration file:**
+
+For macOS/Linux:
 
 ```bash
-source venv/bin/activate
+cp .env.example .env
 ```
 
-### 5. Install Dependencies
+For Windows Command Prompt:
+
+```cmd
+copy .env.example .env
+```
+
+**Generate the application key:**
 
 ```bash
-pip install -r requirements.txt
+php artisan key:generate
 ```
 
-### 6. Run the Project
+**Configure your database credentials in the `.env` file:**
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=forum_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Create a database named `forum_db` in MySQL.
+
+**Run database migrations:**
 
 ```bash
-jupyter notebook
+php artisan migrate
 ```
 
-Follow the notebook execution order to reproduce the analysis.
+If the project includes database seeders, run:
+
+```bash
+php artisan db:seed
+```
+
+**Start the Laravel development server:**
+
+```bash
+php artisan serve
+```
+
+The backend API will be available at:
+
+```text
+http://127.0.0.1:8000
+```
 
 ---
 
+### 4. Frontend Setup (Vue.js)
+
+Open another terminal and navigate to the Vue.js frontend directory:
+
+```bash
+cd forum-frontend
+```
+
+**Install frontend dependencies:**
+
+```bash
+npm install
+```
+
+**Configure the API base URL in the frontend environment file, if required:**
+
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8000/api
+```
+
+**Start the Vue.js development server:**
+
+```bash
+npm run dev
+```
+
+The frontend will be available at:
+
+```text
+http://localhost:5173
+```
+
+---
+
+### 5. Running the Complete Application
+
+Make sure both services are running simultaneously in separate terminals.
+
+| Component | Command | Local URL |
+|:---|:---|:---|
+| Laravel Backend | `php artisan serve` | `http://127.0.0.1:8000` |
+| Vue.js Frontend | `npm run dev` | `http://localhost:5173` |
+
+Open the Vue.js frontend URL in your browser to access the **FORUM** application.
+
+---
+
+**Note:** Adjust directory names, environment variables, and service commands according to the actual repository structure and configuration.
 ## 📚 Data Source(s)
 
 List all datasets and references used in the project.
 
 | Dataset / Source | Description                        | Link                          |
 | ---------------- | ---------------------------------- | ----------------------------- |
-| Dataset 1        | Description of the dataset         | [Source](https://example.com) |
-| Dataset 2        | Description of the dataset         | [Source](https://example.com) |
-| Reference 1      | Supporting research or publication | [Source](https://example.com) |
+| Dataset 1        | DPWH Cabuyao Dataset               | [Reference](https://lovethephilippines.com/data) |
 
 **Note:** Cite the original data providers and disclose any preprocessing or limitations.
 
@@ -225,7 +453,7 @@ List all datasets and references used in the project.
 
 ### Watch Our Project Presentation
 
-[▶️ Click Here to Watch the Video Pitch](YOUR_VIDEO_LINK)
+[▶️ Click Here to Watch the Video Pitch](https://youtu.be/yTc7RBLRxAo)
 
 \</div>
 
